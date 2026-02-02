@@ -1,0 +1,15 @@
+[package]
+edition = "2024"
+name = "rtotp"
+version = "0.1.0"
+
+[[bin]]
+name = "rtotp"
+path = "src/main.rs"
+
+[profile.release]
+codegen-units = 1
+lto = true
+
+[dependencies]
+clap = { version = "4.5.49", features = ["derive"] }
